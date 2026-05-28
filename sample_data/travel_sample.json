@@ -1,0 +1,14 @@
+[
+  {"trip_id": "TRP-001", "traveler_id": "EMP-101", "trip_type": "flight", "origin": "BLR", "destination": "DEL", "start_date": "2024-01-10", "end_date": "2024-01-10", "cabin_class": "economy", "vendor": "IndiGo", "amount": 8500, "currency": "INR"},
+  {"trip_id": "TRP-002", "traveler_id": "EMP-102", "trip_type": "flight", "origin": "BOM", "destination": "LHR", "start_date": "2024-01-15", "end_date": "2024-01-15", "cabin_class": "business", "vendor": "British Airways", "amount": 185000, "currency": "INR"},
+  {"trip_id": "TRP-003", "traveler_id": "EMP-102", "trip_type": "hotel", "start_date": "2024-01-15", "end_date": "2024-01-18", "vendor": "Marriott Heathrow", "amount": 45000, "currency": "INR"},
+  {"trip_id": "TRP-004", "traveler_id": "EMP-103", "trip_type": "flight", "origin": "DEL", "destination": "SIN", "start_date": "2024-02-05", "end_date": "2024-02-05", "cabin_class": "economy", "vendor": "Singapore Airlines", "amount": 32000, "currency": "INR"},
+  {"trip_id": "TRP-005", "traveler_id": "EMP-103", "trip_type": "hotel", "start_date": "2024-02-05", "end_date": "2024-02-08", "vendor": "Marina Bay Sands", "amount": 62000, "currency": "INR"},
+  {"trip_id": "TRP-006", "traveler_id": "EMP-104", "trip_type": "taxi", "distance_km": 45, "start_date": "2024-01-20", "vendor": "Ola", "amount": 850, "currency": "INR"},
+  {"trip_id": "TRP-007", "traveler_id": "EMP-105", "trip_type": "flight", "origin": "BLR", "destination": "JFK", "start_date": "2024-02-20", "end_date": "2024-02-20", "cabin_class": "economy", "vendor": "Emirates", "amount": 95000, "currency": "INR"},
+  {"trip_id": "TRP-008", "traveler_id": "EMP-101", "trip_type": "train", "distance_km": 350, "start_date": "2024-03-01", "vendor": "Indian Railways", "amount": 1200, "currency": "INR"},
+  {"trip_id": "TRP-009", "traveler_id": "EMP-106", "trip_type": "flight", "origin": "BLR", "destination": "CDG", "start_date": "2024-03-10", "end_date": "2024-03-10", "cabin_class": "business", "vendor": "Air France", "amount": 210000, "currency": "INR"},
+  {"trip_id": "TRP-010", "traveler_id": "EMP-106", "trip_type": "hotel", "start_date": "2024-03-10", "end_date": "2024-03-14", "vendor": "Le Meridien Paris", "amount": 85000, "currency": "INR"},
+  {"trip_id": "TRP-011", "traveler_id": "EMP-107", "trip_type": "car rental", "distance_km": 280, "start_date": "2024-02-12", "end_date": "2024-02-14", "vendor": "Avis", "amount": 12000, "currency": "INR"},
+  {"trip_id": "TRP-012", "traveler_id": "EMP-108", "trip_type": "flight", "origin": "XXX", "destination": "YYY", "start_date": "2024-03-20", "end_date": "2024-03-20", "cabin_class": "economy", "vendor": "Unknown Airline", "amount": 5000, "currency": "INR"}
+]
